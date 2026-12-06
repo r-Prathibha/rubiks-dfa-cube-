@@ -1,0 +1,6 @@
+{
+  "name": "Rubik's Cube Automata Simulator",
+  "description": "Interactive 3D 3x3 Rubik's Cube simulator with smooth layer turns, live D6 automata state tracking (q0 to q11), and BFS shortest-path auto-solver.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
